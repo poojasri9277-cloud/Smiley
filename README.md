@@ -48,11 +48,6 @@ Canvas Studio is a simple drawing application developed using HTML, CSS and Java
 ## OUTPUT
 <img width="970" height="592" alt="Screenshot 2026-12-05 193145" src="https://github.com/user-attachments/assets/9f43a071-7cd9-434f-b096-b01131a6447e" />
 
-## RESULT
-Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
-
-
-
 
 ## RESULT
 Thus the program for creating Smiley using HTML5 Canvas graphics is successfully executed.
