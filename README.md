@@ -22,6 +22,7 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
+'''
 1.Index page:
 <!DOCTYPE html>
 <html lang="en">
@@ -766,6 +767,7 @@ footer {
         height: 350px;
     }
 }
+'''
 
 
 ## OUTPUT
