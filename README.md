@@ -767,11 +767,90 @@ footer {
         height: 350px;
     }
 }
+<!DOCTYPE html>
+<html>
+<head>
+<title>Smiley Drawing - HTML5 Canvas</title>
+<style>
+body{text-align:center;font-family:Arial;background:#fef9e7}
+canvas{border:2px solid #333;border-radius:15px;background:white;margin-top:20px}
+button{padding:10px 20px;margin:5px;font-size:16px;border:none;border-radius:8px;cursor:pointer;background:#f1c40f}
+</style>
+</head>
+<body>
+
+<h2>😊 Smiley Drawing using HTML5 Canvas</h2>
+<canvas id="myCanvas" width="400" height="400"></canvas>
+<br>
+<button onclick="drawSmiley('happy')">Happy</button>
+<button onclick="drawSmiley('sad')">Sad</button>
+<button onclick="drawSmiley('wink')">Wink</button>
+
+<script>
+let canvas = document.getElementById('myCanvas');
+let ctx = canvas.getContext('2d');
+
+function drawSmiley(mood){
+  ctx.clearRect(0,0,400,400);
+
+  // Face - Manjal Circle
+  ctx.beginPath();
+  ctx.arc(200,200,150,0,Math.PI*2);
+  ctx.fillStyle = 'yellow';
+  ctx.fill();
+  ctx.strokeStyle = 'black';
+  ctx.lineWidth = 3;
+  ctx.stroke();
+
+  // Left Eye
+  ctx.beginPath();
+  ctx.arc(150,160,20,0,Math.PI*2);
+  ctx.fillStyle = 'black';
+  ctx.fill();
+
+  // Right Eye - Wink na line, illa na circle
+  if(mood === 'wink'){
+    ctx.beginPath();
+    ctx.moveTo(230,160);
+    ctx.lineTo(270,160);
+    ctx.strokeStyle = 'black';
+    ctx.lineWidth = 4;
+    ctx.stroke();
+  } else {
+    ctx.beginPath();
+    ctx.arc(250,160,20,0,Math.PI*2);
+    ctx.fillStyle = 'black';
+    ctx.fill();
+  }
+
+  // Mouth
+  ctx.beginPath();
+  if(mood === 'sad'){
+    // Sad - Thala keela arc
+    ctx.arc(200,280,70,Math.PI*1.15,Math.PI*1.85);
+  } else {
+    // Happy / Wink - Sirippu
+    ctx.arc(200,220,70,0,Math.PI);
+  }
+  ctx.strokeStyle = 'black';
+  ctx.lineWidth = 5;
+  ctx.stroke();
+}
+
+// First la Happy smiley varum
+drawSmiley('happy');
+</script>
+
+</body>
+</html>
 '''
 
 
 ## OUTPUT
-<img width="970" height="592" alt="Screenshot 2026-12-05 193145" src="https://github.com/user-attachments/assets/9f43a071-7cd9-434f-b096-b01131a6447e" />
+<img width="1088" height="572" alt="WhatsApp Image 2026-12-06 at 1 18 39 PM" src="https://github.com/user-attachments/assets/11642640-6dfc-4742-b6c2-85a6b58f3422" />
+<img width="1091" height="557" alt="WhatsApp Image 2026-12-06 at 1 19 10 PM" src="https://github.com/user-attachments/assets/d785d4fc-9cf7-4166-bb33-db47bc1cf39d" />
+
+
 
 
 ## RESULT
